@@ -122,7 +122,7 @@
 import React, { useState, useEffect } from "react";
 import { Mail, Download as DownloadIcon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import hero from "../hero.png";
+import hero from "../Hero.png";
 import CV from "../CV.pdf";
 
 const Hero = () => {
